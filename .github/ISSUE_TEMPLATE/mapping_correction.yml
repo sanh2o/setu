@@ -1,0 +1,49 @@
+name: Section Mapping Correction
+description: Report an incorrect, missing, or outdated 1961 <-> 2025 section pairing or statutory clock rule.
+title: "[mapping] 1961 s."
+labels: ["mapping-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping tighten Setu's concordance.
+        **Privacy reminder:** Please do **not** paste or upload personal tax notices, assessment orders, PANs, or private case details. Cite only public statutory provisions or public court judgments.
+  - type: input
+    id: section_1961
+    attributes:
+      label: Income-tax Act, 1961 section (and sub-section / clause, if relevant)
+      placeholder: "e.g. 197(1) or 10(23C)"
+    validations:
+      required: true
+  - type: input
+    id: section_2025
+    attributes:
+      label: Expected Income-tax Act, 2025 section / schedule row
+      placeholder: "e.g. 395(1) or Schedule III, Sl. No. 8"
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_kind
+    attributes:
+      label: Kind of issue
+      options:
+        - Wrong 2025 counterpart shown
+        - Missing / weak pairing that should be linked
+        - Word-level diff or table-row mismatch
+        - Statutory clock / limitation rule error (clock.html)
+        - Finance Act amendment not yet reflected
+    validations:
+      required: true
+  - type: textarea
+    id: source_citation
+    attributes:
+      label: Official source text or citation
+      description: Quote the relevant enacted wording or provide an official URL (incometaxindia.gov.in, India Code, or Gazette).
+      placeholder: "Section number, Finance Act reference, and short verbatim quote..."
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context (optional)
+      placeholder: "Any extra details that help verify the mapping."

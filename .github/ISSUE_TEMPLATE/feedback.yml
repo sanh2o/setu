@@ -1,0 +1,30 @@
+name: Feedback & Methodology Suggestion
+description: Share feedback on Setu's concordance, Clock Explorer, chapter studies, or methodology.
+title: "[feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggestions from taxpayers, chartered accountants, students, journalists, and researchers are welcome.
+        **Privacy reminder:** Please do **not** share personal tax filings, notices, PANs, or private client facts.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Concordance table (index.html)
+        - Transition & Statutory Clock Explorer (clock.html)
+        - Chapter study (reassessment / TDS & TCS / capital gains)
+        - Methodology & CIT(A)/NFAC data gap note
+        - Request a new chapter study
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What would make Setu more useful or clearer?
+      placeholder: "Describe the issue, question, or improvement idea."
+    validations:
+      required: true
